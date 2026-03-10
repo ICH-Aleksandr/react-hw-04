@@ -1,0 +1,35 @@
+.cardContainer {
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #d3d3d3;
+  border-radius: 12px;
+  padding: 6px;
+  background-color: white;
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.5),
+    0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.cardInfo {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.list li {
+  margin-bottom: 6px;
+}
